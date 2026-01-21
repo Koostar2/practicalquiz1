@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature - The Physical Universe</title>
+    <style>
+        /* Overall page background to match the grey browser environment in the image */
+        body {
+            background-color: #73777a;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 40px 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* The white-bordered main container */
+        .page-container {
+            width: 750px;
+            background-color: #e5d18d; /* Main tan/yellow background */
+            border: 4px solid white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header section with background image and specific text spacing */
+        header {
+            background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                              url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&q=80&w=800');
+            background-size: cover;
+            background-position: center;
+            background-image: url(img/header.jpg);
+            height: 160px;
+            padding: 30px;
+            color: white;
+            box-sizing: border-box;
+            border-bottom: 2px solid #8b4513;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+            letter-spacing: 14px; /* Wide spacing for 'N A T U R E' */
+            font-weight: bold;
+        }
+
+        header p {
+            margin: 5px 0 0 2px;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Main body layout (Content + Sidebar) */
+        .main-wrapper {
+            display: flex;
+        }
+
+        /* Main Text Column */
+        main {
+            flex: 2;
+            padding: 20px 25px;
+            color: #3d3419;
+            line-height: 1.4;
+            font-size: 14px;
+        }
+
+        main h2 {
+            color: #8b4513; /* Earthy brown/rust color */
+            font-size: 16px;
+            margin: 15px 0 10px 0;
+            text-transform: uppercase;
+        }
+
+        main p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        /* Sidebar Column */
+        aside {
+            flex: 1;
+            background-color: #f1e4a3; /* Lighter tan for sidebar */
+            border-left: 1px dotted #8b4513; /* The dotted separator seen in the image */
+            padding: 0;
+        }
+
+        .sidebar-heading {
+            background-color: #5d614a; /* Olive green header */
+            color: white;
+            padding: 8px 12px;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        .sidebar-content {
+            padding: 15px;
+        }
+
+        aside h3 {
+            font-size: 14px;
+            margin: 15px 0 10px 0;
+            font-weight: normal;
+        }
+
+        aside ul {
+            list-style-type: none; /* Custom square bullets */
+            padding-left: 15px;
+            margin: 0;
+        }
+
+        aside li {
+            position: relative;
+            margin-bottom: 8px;
+            font-size: 13px;
+        }
+
+        /* Recreating the small black square bullets */
+        aside li::before {
+            content: "■";
+            position: absolute;
+            left: -15px;
+            font-size: 10px;
+            color: #333;
+            top: 2px;
+        }
+
+        aside a {
+            color: #0000ee;
+            text-decoration: underline;
+        }
+
+        /* Footer styling */
+        footer {
+            background-color: #5d614a; /* Matches sidebar header */
+            background-image: url(img/footer.jpg);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-container">
+    <header>
+        <h1>N A T U R E</h1>
+        <p>THE PHYSICAL UNIVERSE</p>
+    </header>
+
+    <div class="main-wrapper">
+        <main>
+            <h2>NATURE</h2>
+            <p>Nature, in the broadest sense, is the natural world, physical universe, material world or material universe. "Nature" refers to the phenomena of the physical world, and also to life in general. Manufactured objects and human interaction are, in common usage, not considered part of nature unless qualified in ways such as "human nature" or "the whole of nature". Nature is generally distinguished from the supernatural. It ranges in scale from the subatomic to the galactic.</p>
+
+            <h2>EARTH</h2>
+            <p>Earth (or, "the earth") the fifth largest planet in the solar system, third in order of distance from the Sun. It is the largest of its planetary system's terrestrial planets and the only place in the universe known to support life.</p>
+            <p>The most prominent features of the earth's climate are its two large polar regions, two relatively narrow temperate zones, and a wide equatorial tropical to subtropical region. Precipitation patterns vary widely according to location, ranging from several metres of water per year to less than a millimetre. About 70 percent of the surface is covered by salt-water oceans. The remainder consists of continents and islands, with the vast majority of the inhabited land in the Northern Hemisphere.</p>
+
+            <h2>LIFE</h2>
+            <p>Although there is no universal agreement on the definition of life, scientists generally accept that the biological manifestation of life is characterized by organization, metabolism, growth, adaptation, response to stimuli and reproduction. Life may also be said to be simply the characteristic state of organisms.</p>
+        </main>
+
+        <aside>
+            <div class="sidebar-heading">See also</div>
+            <div class="sidebar-content">
+                <h3>Science:</h3>
+                <ul>
+                    <li><a href="#">Natural history</a></li>
+                    <li><a href="#">Natural philosophy</a></li>
+                    <li><a href="#">Natural science</a></li>
+                </ul>
+
+                <h3>Philosophy:</h3>
+                <ul>
+                    <li><a href="#">Nature (philosophy)</a></li>
+                    <li><a href="#">Mother Nature</a></li>
+                    <li><a href="#">Naturalism (philosophy)</a></li>
+                </ul>
+
+                <h3>Organizations:</h3>
+                <ul>
+                    <li><a href="#">The Nature <br> Conservancy</a></li>
+                    <li><a href="#">Nature Detectives</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        &copy; Copyright 2008 Wikipedia
+    </footer>
+</div>
+
+</body>
+</html>
